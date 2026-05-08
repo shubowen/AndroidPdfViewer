@@ -1,11 +1,12 @@
 apply plugin: 'com.android.application'
 
 android {
+    namespace 'com.github.barteksc.sample'
     compileSdkVersion 33
 
     defaultConfig {
         applicationId "com.github.barteksc.sample"
-        minSdkVersion 14
+        minSdkVersion 21
         targetSdkVersion 33
         versionCode 3
         versionName "3.0.0"
